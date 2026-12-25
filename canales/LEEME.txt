@@ -1,0 +1,1 @@
+Qué versión le toca a cada canal. Lo escribe el proceso automático; no se edita a mano.
